@@ -1,0 +1,35 @@
+# Generated outputs
+output/
+my_project/
+*.log
+
+# Data and secrets must never be committed
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.pkl
+*.pickle
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+
+# Python (for code an assistant writes in my_project/)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
